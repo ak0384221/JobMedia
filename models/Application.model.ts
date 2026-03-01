@@ -6,7 +6,7 @@ const ApplicationSchema = new mongoose.Schema(
       type: mongoose.Schema.Types.ObjectId,
       ref: "Job",
       required: true,
-      index: true, // Important for querying applications per job
+      index: true, // for querying applications per job
     },
     name: {
       type: String,
